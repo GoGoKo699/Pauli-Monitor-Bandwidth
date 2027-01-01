@@ -1,0 +1,5 @@
+# Pauli error monitoring
+Start with README.md for the two-wire example. In science/README.md the error coordinates are binary, S is uniform and T is the observation kernel. The monitor is classical.
+For implementation read science/encoding.md. For arbitrary codes read science/converse.md, especially the reference marginal after conditioning. Distinguish perfect transmission from the quantitative bound for imperfect codes.
+Study learning/bridge.md and learning/README.md for the path from stabilizers. See references/README.md for context.
+Run python3 verification/check.py. The 1,217 small examples concern linear reports only.
